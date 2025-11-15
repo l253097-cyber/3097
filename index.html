@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hafsa's Bakery</title>
+<link rel="stylesheet" href="style1.css">
+</head>
+
+<body>
+
+<header>
+  <h1>Hafsa's Bakery</h1>
+  <p>Fresh | Soft | Sweet</p>
+</header>
+
+<main>
+  <section class="hero">
+    <h2>Welcome to Bakery</h2>
+    <p>Homemade cakes and pastries, baked with love.</p>
+  </section>
+
+  <section class="products">
+    <h2>Menu</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Chocolate Cake</h3>
+        <p>Rich and moist</p>
+      </div>
+
+      <div class="card">
+        <h3>Strawberry Cupcake</h3>
+        <p>Soft and creamy</p>
+      </div>
+
+      <div class="card">
+        <h3>Vanilla Pastry</h3>
+        <p>Soft and delicious</p>
+      </div>
+
+      <div class="card">
+        <h3>Cookies</h3>
+        <p>Crispy and rich</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="order">
+    <h2>Place an Order now!</h2>
+
+    <form>
+
+      <label>Name
+        <input type="text" required>
+      </label>
+
+      <label>Email
+        <input type="email" required>
+      </label>
+
+       <label>Address
+        <input type="address" required>
+      </label>
+
+       <label>Contact No.
+        <input type="contact no." required>
+      </label>
+
+      <fieldset>
+        <legend>Select Items</legend>
+        <label><input type="checkbox"> Cakes</label>
+        <label><input type="checkbox"> Cupcakes</label>
+        <label><input type="checkbox"> Cookies</label>
+        <label><input type="checkbox"> Pastries</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Order Type</legend>
+        <label><input type="radio" name="delivery"> Pickup</label>
+        <label><input type="radio" name="delivery"> Home Delivery</label>
+      </fieldset>
+
+      <label>Cake Size
+        <select>
+          <option>Small</option>
+          <option>Medium</option>
+          <option>Large</option>
+        </select>
+      </label>
+
+      <label>Message on Cake
+        <textarea></textarea>
+      </label>
+
+      <button type="submit">Submit Order</button>
+      <button type="reset">Reset</button>
+    </form>
+
+  </section>
+
+</main>
+
+<footer>
+  <p>Hafsa's Bakery</p>
+</footer>
+
+</body>
+</html>
+
+<head>
+  <style>
+     body {
+    background-color: #dfd0e1;
+    font-family: sans-serif;
+    color: #380932;
+    text-align: center; 
+}
+header {
+    padding: 30px;
+    border-bottom: 2px solid rgb(76, 21, 68);
+}
+header h1 {
+    margin-bottom: 10px;
+}
+header p {
+    font-style: sans-serif;
+    color: #803277;
+}
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    gap: 50px;
+    padding: 10px 10px;
+}
+.hero {
+    max-width: 800px;
+}
+.products {
+    max-width: 1000px;
+}
+.products h2 {
+    margin-bottom: 20px;
+}
+.grid {
+    display: flex;
+    justify-content: center; 
+    flex-wrap: wrap; 
+    gap: 20px;
+}
+.card {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    width: 200px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+.order {
+    max-width: 600px;
+    width: 100%;
+}
+.order h2 {
+    margin-bottom: 20px;
+}
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: center; 
+}
+form label {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-weight: bold;
+}
+form input, form select, form textarea {
+    margin-top: 5px;
+    padding: 8px;
+    width: 80%;
+    max-width: 300px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+form fieldset {
+    border-radius: 5px;
+    padding: 10px;
+    width: 80%;
+    max-width: 300px;
+}
+form legend {
+    font-weight: bold;
+}
+form button {
+    padding: 10px 20px;
+    margin: 5px;
+    border: none;
+    border-radius: 5px;
+    background-color: #a72260;
+    color: #e7c4c4;
+    cursor: pointer;
+}
+form button:hover {
+    background-color: #340a32;
+}
+footer {
+    margin-top: 50px;
+    padding: 20px;
+    border-top: 2px solid rgb(76, 21, 68);
+}
+
+  </style>
+</head>
